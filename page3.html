@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Silly 😜</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;height:100vh;display:flex;justify-content:center;align-items:center;
+background:linear-gradient(135deg,#1e1e2f,#3a0ca3,#7209b7);color:white;font-family:'Poppins',sans-serif;
+opacity:0;animation:fadeIn 1s forwards;}
+@keyframes fadeIn{to{opacity:1;}}
+.card{width:80vw;max-width:380px;background:rgba(255,255,255,0.08);border-radius:25px;padding:30px;text-align:center;}
+.card img{width:100%;border-radius:20px;margin-bottom:15px;}
+h2{font-size:7vw;font-family:'Great Vibes',cursive;margin-bottom:15px;}
+button{display:block;width:90%;margin:12px auto;padding:12px;border-radius:30px;border:none;cursor:pointer;font-weight:bold;transition:0.3s;}
+button:hover{transform:scale(1.1);}
+</style>
+</head>
+<body>
+
+<div class="card">
+<img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUycWVtNXF1a29ud2Q2OG1pbTRkMTI3NmcxeTNybnVxbWtmZTQ2NnN3ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7nVxy5Npn3ARFPtjgv/giphy.gif" alt="Silly Romantic GIF">
+<h2>What would you choose? 😜</h2>
+<button onclick="goPage4()">45 min slowly 💕</button>
+<button onclick="goPage4()">10 min roughly 😈</button>
+</div>
+
+<script>
+if(window.bgAudio){window.bgAudio.play().catch(()=>{});}
+function goPage4(){document.body.style.opacity=0;setTimeout(()=>{window.location="page4.html";},700);}
+</script>
+</body>
+</html>

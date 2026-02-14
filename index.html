@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I Love You Shreya 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<style>
+body{
+  margin:0;height:100vh;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3,#ff9a9e);
+  font-family:'Poppins',sans-serif;overflow:hidden;
+  transition:opacity 0.8s ease;
+}
+.main-text{
+  font-family:'Great Vibes',cursive;
+  font-size:65px;
+  color:white;
+  text-shadow:0 0 25px #ff0055,0 0 40px #ff4d6d;
+  display:flex;align-items:center;justify-content:center;
+}
+.heart-logo{
+  position:relative;width:40px;height:40px;margin-left:10px;transform:rotate(-45deg);
+  animation:heartBeat 1.2s infinite;
+}
+.heart-logo::before,
+.heart-logo::after{
+  content:"";position:absolute;width:40px;height:40px;background:red;border-radius:50%;
+  box-shadow:0 0 10px #ff4d6d,0 0 20px #ff1e56,0 0 30px #ff0055,0 0 40px #ff4d6d;
+}
+.heart-logo::before{top:-20px;left:0;}
+.heart-logo::after{left:20px;top:0;}
+@keyframes heartBeat{
+0%,100%{ transform: scale(1) rotate(-45deg);}
+25%{ transform: scale(1.1) rotate(-45deg);}
+50%{ transform: scale(1.2) rotate(-45deg);}
+75%{ transform: scale(1.1) rotate(-45deg);}
+}
+.signature{
+  font-family:'Great Vibes',cursive;font-size:30px;margin-top:15px;color:white;
+}
+button{
+  margin-top:40px;padding:15px 40px;border:none;border-radius:40px;
+  background:white;color:#ff4d6d;font-weight:bold;cursor:pointer;transition:0.3s;
+}
+button:hover{transform:scale(1.15);}
+.heart{position:absolute;font-size:20px;color:rgba(255,255,255,0.6);animation:floatUp 10s linear infinite;}
+@keyframes floatUp{
+0%{transform:translateY(100vh) scale(0.8);opacity:0;}
+20%{opacity:1;}100%{transform:translateY(-10vh) scale(1.2);opacity:0;}
+}
+@media(max-width:480px){
+  .main-text{font-size:12vw;}
+  .signature{font-size:5vw;}
+  button{padding:12px 25px;font-size:4vw;}
+  .heart{font-size:14px;}
+}
+</style>
+</head>
+<body>
+<div class="main-text">I Love You Shreya <span class="heart-logo"></span></div>
+<div class="signature">Love From MC Gopuuhhh ❤️</div>
+<button onclick="goPage2()">Surprise Me 💖</button>
+
+<script>
+// Floating hearts
+for(let i=0;i<30;i++){
+  let h=document.createElement("div");
+  h.className="heart";h.innerHTML="❤";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(8+Math.random()*5)+"s";
+  document.body.appendChild(h);
+}
+
+// Music
+let bgAudio;
+function startMusic(){
+  if(!bgAudio){
+    bgAudio = new Audio("until-i-found-you.mp3");
+    bgAudio.loop = true;
+    bgAudio.volume = 0.6;
+    bgAudio.play().catch(()=>{console.log("Click required to play music");});
+    localStorage.setItem("musicPlaying","yes");
+  }
+}
+
+function goPage2(){
+  startMusic();
+  document.body.style.opacity=0;
+  setTimeout(()=>{ window.location="page2.html"; }, 800);
+}
+</script>
+</body>
+</html>

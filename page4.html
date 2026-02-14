@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endless Love ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;height:100vh;display:flex;justify-content:center;align-items:center;
+background:linear-gradient(135deg,#240046,#5a189a,#9d4edd);color:white;font-family:'Poppins',sans-serif;
+overflow:hidden;opacity:0;animation:fadeIn 1s forwards;}
+@keyframes fadeIn{to{opacity:1;}}
+.card{width:80vw;max-width:400px;background:rgba(255,255,255,0.08);backdrop-filter:blur(10px);border-radius:25px;padding:25px;text-align:center;animation:heartbeat 3s infinite;position:relative;z-index:2;}
+.card img{width:100%;border-radius:20px;margin-bottom:15px;}
+h1{font-size:7vw;font-family:'Poppins',sans-serif;margin-bottom:0;font-weight:500;color:white;text-shadow:0 0 10px rgba(255,255,255,0.6);}
+.heart{position:absolute;font-size:20px;color:rgba(255,255,255,0.6);animation:floatUp 10s linear infinite;}
+@keyframes heartbeat{0%{transform:scale(1);}25%{transform:scale(1.05);}40%{transform:scale(0.98);}60%{transform:scale(1.08);}100%{transform:scale(1);}}
+@keyframes floatUp{0%{transform:translateY(100vh) scale(0.8);opacity:0;}20%{opacity:1;}100%{transform:translateY(-10vh) scale(1.2);opacity:0;}}
+</style>
+</head>
+<body>
+
+<script>
+for(let i=0;i<25;i++){
+  let h=document.createElement("div");h.className="heart";h.innerHTML="❤";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(8+Math.random()*5)+"s";
+  document.body.appendChild(h);
+}
+if(window.bgAudio){window.bgAudio.play().catch(()=>{});}
+</script>
+
+<div class="card">
+<img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyY3R0cnp0OHB2d3I0Y3FjaDlhbG5wZG5ucDMybzR1b2F4Y3J5a3ppYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vPzbDN4rBxuvtpSpzF/giphy.gif" alt="Romantic GIF">
+<h1>Jadi ai RMT Basse Noparongor</h1>
+  <p>❤️💞 LOVE YOU 💞❤️</p>
+  <p>❤️Cute, Sexy, Horny Waifu❤️</p>
+</div>
+</body>
+</html>
